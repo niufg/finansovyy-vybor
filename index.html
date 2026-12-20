@@ -1,55 +1,91 @@
-
-
 <!DOCTYPE html>
-
 <html lang="ru">
-
 <head>
-
 <meta charset="UTF-8">
-
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
 <meta name="theme-color" content="#10131d">
-
 <title>Финансовый выбор — каталог займов</title>
-
 <style>
-
 *{box-sizing:border-box}
-
 body{margin:0;background:#10131d;color:#fff;font-family:Arial,sans-serif}
-
 header{padding:24px 18px;border-bottom:1px solid #292d3a}
-
 .container{max-width:1000px;margin:auto}
-
 .logo{font-size:25px;font-weight:bold;color:#8b9cff}
-
 .logo span{color:white}
-
 .hero{padding:45px 18px;text-align:center}
-
 .hero h1{font-size:32px;margin:0 0 15px}
-
 .hero p{color:#a7adbd;line-height:1.6}
-
-.search{width:100%;padding:15px;border-radius:12px;border:1px solid #34394a;background:#1b2030;color:white;margin-top:20px}
-
+.search{width:100%;padding:15px;border-radius:12px;border:1px solid #30364a;background:#1b2030;color:#fff;font-size:16px;margin-top:20px}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;padding:20px 18px}
-
 .card{background:#1b2030;border:1px solid #30364a;border-radius:16px;padding:22px}
-
 .card h2{margin-top:0;font-size:21px}
-
 .tag{color:#91a1ff;font-size:13px}
-
 .amount{font-size:25px;font-weight:bold;margin:17px 0}
-
 .card p{color:#a7adbd;font-size:14px;line-height:1.5}
-
 .btn{display:block;text-align:center;background:#6579ff;color:white;padding:14px;border-radius:10px;text-decoration:none;font-weight:bold;margin-top:20px}
-
 footer{text-align:center;padding:35px 18px;color:#81889a;font-size:12px;line-height:1.7}
-
 </style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <div class="logo">Финансовый <span>выбор</span></div>
+  </div>
+</header>
+
+<main class="container">
+  <section class="hero">
+    <h1>Каталог займов</h1>
+    <p>Сравните условия популярных сервисов и выберите подходящий вариант.</p>
+    <input class="search" id="search" type="search" placeholder="Поиск по названию">
+  </section>
+
+  <section class="cards" id="cards">
+    <div class="card">
+      <div class="tag">Первый займ</div>
+      <h2>Название сервиса 1</h2>
+      <div class="amount">до 30 000 ₽</div>
+      <p>Срок: до 30 дней<br>Ставка: укажите ставку<br>Решение: онлайн</p>
+      <a class="btn" href="#">Подробнее</a>
+    </div>
+
+    <div class="card">
+      <div class="tag">Для постоянных клиентов</div>
+      <h2>Название сервиса 2</h2>
+      <div class="amount">до 50 000 ₽</div>
+      <p>Срок: до 60 дней<br>Ставка: укажите ставку<br>Решение: онлайн</p>
+      <a class="btn" href="#">Подробнее</a>
+    </div>
+
+    <div class="card">
+      <div class="tag">На карту</div>
+      <h2>Название сервиса 3</h2>
+      <div class="amount">до 100 000 ₽</div>
+      <p>Срок: до 12 месяцев<br>Ставка: укажите ставку<br>Решение: онлайн</p>
+      <a class="btn" href="#">Подробнее</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    Информация носит справочный характер и не является публичной офертой.<br>
+    Условия займов определяет кредитор. Внимательно читайте договор перед оформлением.<br>
+    © Финансовый выбор
+  </div>
+</footer>
+
+<script>
+  var input = document.getElementById('search');
+  var cards = document.querySelectorAll('#cards .card');
+  input.addEventListener('input', function () {
+    var q = input.value.toLowerCase().trim();
+    cards.forEach(function (c) {
+      c.style.display = c.textContent.toLowerCase().indexOf(q) === -1 ? 'none' : '';
+    });
+  });
+</script>
+
+</body>
+</html>
