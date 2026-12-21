@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://finansovyy-vybor.vercel.app/sitemap.xml
