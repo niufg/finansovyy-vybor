@@ -19,6 +19,8 @@
 <meta name="google-site-verification" content="C7rR9v-XVU3rY0RDnZ59G7Q7bkltcIF9P00S2RpOahY" />
 <meta name="yandex-verification" content="5228c476c8b3d51d" />
 
+<script>document.documentElement.className+=' js';</script>
+
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
 {"@type":"Question","name":"Что такое микрозайм?","acceptedAnswer":{"@type":"Answer","text":"Это краткосрочный заём на небольшую сумму, который выдаёт микрофинансовая организация. Условия, ставку и срок определяет кредитор."}},
@@ -29,132 +31,220 @@
 </script>
 
 <style>
-:root{--bg:#0b0e17;--panel:#151a28;--line:#262d42;--text:#f2f4fb;--muted:#a3abc2;--a1:#7c8cff;--a2:#9b6bff}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.5}
-.container{max-width:1000px;margin:auto;padding:0 18px}
+:root{--bg:#0b0e17;--panel:#141928;--panel2:#10141f;--line:#252c42;--text:#f2f4fb;--muted:#a3abc2;--a1:#7c8cff;--a2:#9b6bff}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}
+.container{max-width:1040px;margin:auto;padding:0 18px}
+a{color:inherit}
 
-header{position:sticky;top:0;z-index:10;background:rgba(11,14,23,.85);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.bar{display:flex;align-items:center;gap:10px;padding:16px 18px}
-.mark{width:32px;height:32px;border-radius:10px;background:linear-gradient(135deg,var(--a1),var(--a2));display:grid;place-items:center;font-weight:800;font-size:16px;color:#fff}
-.logo{font-size:20px;font-weight:800;letter-spacing:.2px}
+/* header */
+header{position:sticky;top:0;z-index:20;background:rgba(11,14,23,.82);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 18px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.mark{width:34px;height:34px;border-radius:11px;background:linear-gradient(135deg,var(--a1),var(--a2));display:grid;place-items:center;font-weight:800;font-size:17px;color:#fff;box-shadow:0 6px 18px rgba(124,140,255,.35)}
+.logo{font-size:19px;font-weight:800;letter-spacing:.2px}
 .logo span{color:var(--a1)}
+nav{display:flex;gap:4px}
+nav a{text-decoration:none;font-size:14px;color:var(--muted);padding:8px 12px;border-radius:10px;transition:background .2s,color .2s}
+nav a:hover{background:var(--panel);color:#fff}
 
-.hero{position:relative;text-align:center;padding:56px 18px 34px;overflow:hidden}
-.hero::before{content:"";position:absolute;left:50%;top:-140px;width:560px;height:560px;transform:translateX(-50%);background:radial-gradient(circle,rgba(124,140,255,.28),transparent 65%);pointer-events:none}
-.hero>*{position:relative}
-.hero h1{font-size:clamp(30px,7vw,46px);line-height:1.12;margin:0 0 14px;font-weight:800}
+/* hero */
+.hero{position:relative;text-align:center;padding:54px 0 26px;overflow:hidden}
+.hero::before{content:"";position:absolute;left:50%;top:-170px;width:620px;height:620px;transform:translateX(-50%);background:radial-gradient(circle,rgba(124,140,255,.26),transparent 65%);pointer-events:none}
+.hero .container{position:relative}
+.eyebrow{display:inline-block;font-size:12px;letter-spacing:.8px;text-transform:uppercase;color:var(--a1);background:rgba(124,140,255,.12);border:1px solid rgba(124,140,255,.28);padding:6px 12px;border-radius:999px;margin-bottom:16px}
+.hero h1{font-size:clamp(30px,7vw,48px);line-height:1.1;margin:0 0 14px;font-weight:800;letter-spacing:-.5px}
 .hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--a1),var(--a2));-webkit-background-clip:text;background-clip:text;color:transparent}
-.hero p{color:var(--muted);font-size:17px;max-width:560px;margin:0 auto}
-.pills{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:22px 0 6px}
-.pills span{font-size:13px;padding:7px 13px;border:1px solid var(--line);border-radius:999px;background:rgba(21,26,40,.7);color:var(--muted)}
-.search{width:100%;max-width:560px;display:block;margin:22px auto 0;padding:16px 18px;border-radius:14px;border:1px solid var(--line);background:var(--panel);color:#fff;font-size:16px;outline:none;transition:border-color .2s,box-shadow .2s}
+.hero p{color:var(--muted);font-size:17px;max-width:540px;margin:0 auto}
+.searchwrap{position:relative;max-width:560px;margin:26px auto 0}
+.searchwrap svg{position:absolute;left:16px;top:50%;transform:translateY(-50%);width:20px;height:20px;stroke:var(--muted);fill:none;stroke-width:2;pointer-events:none}
+.search{width:100%;padding:16px 18px 16px 46px;border-radius:14px;border:1px solid var(--line);background:var(--panel);color:#fff;font-size:16px;outline:none;transition:border-color .2s,box-shadow .2s}
+.search::placeholder{color:#6f7892}
 .search:focus{border-color:var(--a1);box-shadow:0 0 0 4px rgba(124,140,255,.18)}
 
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:18px;padding:22px 0 8px}
-.card{position:relative;background:linear-gradient(180deg,#171d2e,#121726);border:1px solid var(--line);border-radius:20px;padding:24px;display:flex;flex-direction:column;transition:transform .2s,border-color .2s,box-shadow .2s}
-.card::before{content:"";position:absolute;left:24px;right:24px;top:0;height:3px;border-radius:0 0 4px 4px;background:linear-gradient(90deg,var(--a1),var(--a2))}
-.card:hover{transform:translateY(-4px);border-color:#3a4468;box-shadow:0 14px 34px rgba(0,0,0,.35)}
-.tag{align-self:flex-start;font-size:11px;letter-spacing:.6px;text-transform:uppercase;color:var(--muted);border:1px solid var(--line);padding:3px 9px;border-radius:999px}
-.card h2{font-size:23px;margin:14px 0 4px}
-.lbl{font-size:13px;color:var(--muted);margin-top:10px}
-.amount{font-size:32px;font-weight:800;margin:2px 0 14px;background:linear-gradient(90deg,#fff,#c9d0ff);-webkit-background-clip:text;background-clip:text;color:transparent}
-.card ul{list-style:none;margin:0 0 18px;padding:0;flex:1}
-.card li{position:relative;padding:6px 0 6px 26px;font-size:14px;color:var(--muted)}
-.card li::before{content:"✓";position:absolute;left:0;top:6px;width:18px;height:18px;border-radius:50%;background:rgba(124,140,255,.18);color:var(--a1);font-size:11px;font-weight:700;display:grid;place-items:center}
-.btn{display:block;text-align:center;background:linear-gradient(135deg,var(--a1),var(--a2));color:#fff;padding:15px;border-radius:12px;text-decoration:none;font-weight:700;font-size:16px;transition:filter .2s,transform .1s}
-.btn:hover{filter:brightness(1.1)}
-.btn:active{transform:scale(.98)}
-.empty{display:none;text-align:center;color:var(--muted);padding:26px 0}
+/* toolbar */
+.toolbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding:26px 0 6px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font:inherit;font-size:14px;color:var(--muted);background:var(--panel);border:1px solid var(--line);padding:9px 15px;border-radius:999px;cursor:pointer;transition:all .2s}
+.chip:hover{color:#fff;border-color:#3a4468}
+.chip.on{color:#fff;background:linear-gradient(135deg,var(--a1),var(--a2));border-color:transparent;font-weight:600}
+.meta{display:flex;align-items:center;gap:12px;font-size:14px;color:var(--muted)}
+.sort{font:inherit;font-size:14px;color:var(--text);background:var(--panel);border:1px solid var(--line);padding:9px 12px;border-radius:10px;outline:none;cursor:pointer}
 
-section.block{padding:38px 0 6px}
-.block h2{font-size:27px;margin:0 0 8px}
-.block>p.lead{color:var(--muted);margin:0 0 20px}
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
-.step{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px}
-.num{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--a1),var(--a2));display:grid;place-items:center;font-weight:800;margin-bottom:12px}
+/* cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:18px;padding:16px 0 6px}
+.card{position:relative;background:linear-gradient(180deg,#171d2f,#111624);border:1px solid var(--line);border-radius:22px;padding:22px;display:flex;flex-direction:column;transition:transform .25s,border-color .25s,box-shadow .25s}
+.card::before{content:"";position:absolute;left:22px;right:22px;top:0;height:3px;border-radius:0 0 4px 4px;background:linear-gradient(90deg,var(--a1),var(--a2));opacity:.9}
+.card:hover{transform:translateY(-4px);border-color:#3a4468;box-shadow:0 16px 36px rgba(0,0,0,.38)}
+.head{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.who{display:flex;align-items:center;gap:12px;min-width:0}
+.ava{flex:none;width:46px;height:46px;border-radius:14px;background:linear-gradient(135deg,rgba(124,140,255,.25),rgba(155,107,255,.25));border:1px solid rgba(124,140,255,.35);display:grid;place-items:center;font-weight:800;font-size:20px;color:#cfd5ff}
+.card h2{font-size:21px;margin:0;line-height:1.2}
+.tag{flex:none;font-size:10.5px;letter-spacing:.6px;text-transform:uppercase;color:var(--muted);border:1px solid var(--line);padding:3px 9px;border-radius:999px}
+.sum{margin:20px 0 4px;padding:16px;border-radius:16px;background:rgba(124,140,255,.07);border:1px solid rgba(124,140,255,.16)}
+.lbl{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.6px}
+.amount{font-size:31px;font-weight:800;letter-spacing:-.5px;background:linear-gradient(90deg,#fff,#c9d0ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.card ul{list-style:none;margin:14px 0 20px;padding:0;flex:1}
+.card li{position:relative;padding:6px 0 6px 28px;font-size:14px;color:var(--muted)}
+.card li::before{content:"✓";position:absolute;left:0;top:7px;width:19px;height:19px;border-radius:50%;background:rgba(124,140,255,.18);color:var(--a1);font-size:11px;font-weight:700;display:grid;place-items:center}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;background:linear-gradient(135deg,var(--a1),var(--a2));color:#fff;padding:15px;border-radius:13px;text-decoration:none;font-weight:700;font-size:16px;box-shadow:0 8px 22px rgba(124,140,255,.28);transition:filter .2s,transform .1s,box-shadow .2s}
+.btn:hover{filter:brightness(1.1);box-shadow:0 10px 26px rgba(124,140,255,.4)}
+.btn:active{transform:scale(.98)}
+.empty{display:none;text-align:center;color:var(--muted);padding:34px 0}
+.note{font-size:12px;color:#7f87a0;text-align:center;padding:10px 0 0}
+
+/* blocks */
+section.block{padding:44px 0 4px}
+.block h2{font-size:28px;margin:0 0 8px;letter-spacing:-.3px}
+.block>p.lead,.block .lead{color:var(--muted);margin:0 0 22px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+.step{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:22px}
+.num{width:36px;height:36px;border-radius:11px;background:linear-gradient(135deg,var(--a1),var(--a2));display:grid;place-items:center;font-weight:800;margin-bottom:14px}
 .step h3{margin:0 0 6px;font-size:17px}
 .step p{margin:0;color:var(--muted);font-size:14px}
 
-details{background:var(--panel);border:1px solid var(--line);border-radius:14px;margin-bottom:10px;overflow:hidden}
-summary{cursor:pointer;padding:17px 46px 17px 18px;font-weight:600;font-size:16px;list-style:none;position:relative}
+details{background:var(--panel);border:1px solid var(--line);border-radius:15px;margin-bottom:10px;overflow:hidden;transition:border-color .2s}
+details[open]{border-color:#3a4468}
+summary{cursor:pointer;padding:18px 48px 18px 18px;font-weight:600;font-size:16px;list-style:none;position:relative}
 summary::-webkit-details-marker{display:none}
-summary::after{content:"+";position:absolute;right:18px;top:50%;transform:translateY(-50%);font-size:22px;color:var(--a1);transition:transform .2s}
+summary::after{content:"+";position:absolute;right:18px;top:50%;transform:translateY(-50%);font-size:24px;color:var(--a1);transition:transform .2s}
 details[open] summary::after{transform:translateY(-50%) rotate(45deg)}
 details p{margin:0;padding:0 18px 18px;color:var(--muted);font-size:15px;line-height:1.7}
 
-footer{margin-top:44px;border-top:1px solid var(--line);text-align:center;padding:32px 18px 40px;color:#7f87a0;font-size:12px;line-height:1.8}
+footer{margin-top:52px;border-top:1px solid var(--line);background:var(--panel2);text-align:center;padding:34px 18px 44px;color:#7f87a0;font-size:12px;line-height:1.85}
 footer b{color:var(--muted)}
+
+/* reveal */
+.js .reveal{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}
+.js .reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .reveal{opacity:1;transform:none;transition:none}.card,.btn{transition:none}}
+@media (max-width:560px){nav a{padding:8px 9px;font-size:13px}.logo{font-size:17px}.toolbar{padding-top:20px}}
 </style>
 </head>
 <body>
 
 <header>
   <div class="container bar">
-    <div class="mark">₽</div>
-    <div class="logo">Финансовый <span>выбор</span></div>
+    <a class="brand" href="#top" aria-label="Финансовый выбор">
+      <div class="mark">₽</div>
+      <div class="logo">Финансовый <span>выбор</span></div>
+    </a>
+    <nav>
+      <a href="#offers">Займы</a>
+      <a href="#how">Как это работает</a>
+      <a href="#faq">Вопросы</a>
+    </nav>
   </div>
 </header>
 
-<main>
+<main id="top">
   <section class="hero">
     <div class="container">
+      <span class="eyebrow">Каталог предложений</span>
       <h1>Каталог <em>займов</em> онлайн</h1>
       <p>Сравните предложения и выберите подходящий вариант.</p>
-      <div class="pills">
-        <span>Заявка онлайн</span>
-        <span>Сравнение предложений</span>
-        <span>Справочная информация</span>
+      <div class="searchwrap">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5" stroke-linecap="round"/></svg>
+        <input class="search" id="search" type="search" placeholder="Поиск по названию" aria-label="Поиск по названию">
       </div>
-      <input class="search" id="search" type="search" placeholder="Поиск по названию" aria-label="Поиск по названию">
     </div>
   </section>
 
   <div class="container">
-    <section class="cards" id="cards">
-      <article class="card">
-        <span class="tag">Реклама</span>
-        <h2>Простой вопрос</h2>
-        <div class="lbl">Сумма</div>
-        <div class="amount">до 30 000 ₽</div>
-        <ul>
-          <li>Заявка онлайн</li>
-          <li>Срок и ставка указаны на сайте кредитора</li>
-          <li>Изучите условия до оформления</li>
-        </ul>
-        <a class="btn" href="https://order.zaim-srochno24.ru/click/89cf3ed8e519bf7eb49b6541316e041b" target="_blank" rel="nofollow sponsored noopener">Перейти к предложению</a>
-      </article>
+    <section id="offers">
+      <div class="toolbar reveal">
+        <div class="chips" id="chips">
+          <button class="chip on" data-f="all" type="button">Все</button>
+          <button class="chip" data-f="low" type="button">До 50 000 ₽</button>
+          <button class="chip" data-f="high" type="button">Свыше 50 000 ₽</button>
+        </div>
+        <div class="meta">
+          <span id="count">Предложений: 5</span>
+          <select class="sort" id="sort" aria-label="Сортировка">
+            <option value="def">По умолчанию</option>
+            <option value="desc">Сумма: по убыванию</option>
+            <option value="asc">Сумма: по возрастанию</option>
+          </select>
+        </div>
+      </div>
 
-      <article class="card">
-        <span class="tag">Реклама</span>
-        <h2>Это легко</h2>
-        <div class="lbl">Сумма</div>
-        <div class="amount">до 50 000 ₽</div>
-        <ul>
-          <li>Заявка онлайн</li>
-          <li>Срок и ставка указаны на сайте кредитора</li>
-          <li>Изучите условия до оформления</li>
-        </ul>
-        <a class="btn" href="https://order.zaim-srochno24.ru/click/1aae49321552cdb71984ff57b02d2c0f" target="_blank" rel="nofollow sponsored noopener">Перейти к предложению</a>
-      </article>
+      <div class="cards" id="cards">
+        <article class="card reveal" data-amount="30000" data-i="1">
+          <div class="head">
+            <div class="who"><div class="ava">П</div><h2>Простой вопрос</h2></div>
+            <span class="tag">Реклама</span>
+          </div>
+          <div class="sum"><div class="lbl">Сумма</div><div class="amount">до 30 000 ₽</div></div>
+          <ul>
+            <li>Заявка онлайн</li>
+            <li>Срок и ставка указаны на сайте кредитора</li>
+            <li>Изучите условия до оформления</li>
+          </ul>
+          <a class="btn" href="https://order.zaim-srochno24.ru/click/89cf3ed8e519bf7eb49b6541316e041b" target="_blank" rel="nofollow sponsored noopener">Перейти к предложению →</a>
+        </article>
 
-      <article class="card">
-        <span class="tag">Реклама</span>
-        <h2>Срочно займ</h2>
-        <div class="lbl">Сумма</div>
-        <div class="amount">до 100 000 ₽</div>
-        <ul>
-          <li>Заявка онлайн</li>
-          <li>Срок и ставка указаны на сайте кредитора</li>
-          <li>Изучите условия до оформления</li>
-        </ul>
-        <a class="btn" href="https://order.zaim-srochno24.ru/click/1df5df6e4ec1c7f3215ebc38f9480841" target="_blank" rel="nofollow sponsored noopener">Перейти к предложению</a>
-      </article>
+        <article class="card reveal" data-amount="50000" data-i="2">
+          <div class="head">
+            <div class="who"><div class="ava">У</div><h2>Умные наличные</h2></div>
+            <span class="tag">Реклама</span>
+          </div>
+          <div class="sum"><div class="lbl">Сумма</div><div class="amount">до 50 000 ₽</div></div>
+          <ul>
+            <li>Заявка онлайн</li>
+            <li>Срок и ставка указаны на сайте кредитора</li>
+            <li>Изучите условия до оформления</li>
+          </ul>
+          <a class="btn" href="https://order.zaim-srochno24.ru/click/1aae49321552cdb71984ff57b02d2c0f" target="_blank" rel="nofollow sponsored noopener">Перейти к предложению →</a>
+        </article>
+
+        <article class="card reveal" data-amount="100000" data-i="3">
+          <div class="head">
+            <div class="who"><div class="ava">С</div><h2>Срочно займ</h2></div>
+            <span class="tag">Реклама</span>
+          </div>
+          <div class="sum"><div class="lbl">Сумма</div><div class="amount">до 100 000 ₽</div></div>
+          <ul>
+            <li>Заявка онлайн</li>
+            <li>Срок и ставка указаны на сайте кредитора</li>
+            <li>Изучите условия до оформления</li>
+          </ul>
+          <a class="btn" href="https://order.zaim-srochno24.ru/click/1df5df6e4ec1c7f3215ebc38f9480841" target="_blank" rel="nofollow sponsored noopener">Перейти к предложению →</a>
+        </article>
+
+        <article class="card reveal" data-amount="65000" data-i="4">
+          <div class="head">
+            <div class="who"><div class="ava">З</div><h2>Займер</h2></div>
+            <span class="tag">Реклама</span>
+          </div>
+          <div class="sum"><div class="lbl">Сумма</div><div class="amount">до 65 000 ₽</div></div>
+          <ul>
+            <li>Заявка онлайн</li>
+            <li>Срок и ставка указаны на сайте кредитора</li>
+            <li>Изучите условия до оформления</li>
+          </ul>
+          <a class="btn" href="https://order.zaim-srochno24.ru/click/48f2f7bd3032f7d5bd2664595f78e1da" target="_blank" rel="nofollow sponsored noopener">Перейти к предложению →</a>
+        </article>
+
+        <article class="card reveal" data-amount="50000" data-i="5">
+          <div class="head">
+            <div class="who"><div class="ava">К</div><h2>Капиталина</h2></div>
+            <span class="tag">Реклама</span>
+          </div>
+          <div class="sum"><div class="lbl">Сумма</div><div class="amount">до 50 000 ₽</div></div>
+          <ul>
+            <li>Заявка онлайн</li>
+            <li>Срок и ставка указаны на сайте кредитора</li>
+            <li>Изучите условия до оформления</li>
+          </ul>
+          <a class="btn" href="https://order.zaim-srochno24.ru/click/7e3060fa5e94a2d9050938146f508fdd" target="_blank" rel="nofollow sponsored noopener">Перейти к предложению →</a>
+        </article>
+      </div>
+      <div class="empty" id="empty">Ничего не найдено. Попробуйте другой запрос или фильтр.</div>
+      <p class="note">Указана максимальная сумма. Итоговые условия определяет кредитор.</p>
     </section>
-    <div class="empty" id="empty">Ничего не найдено. Попробуйте другой запрос.</div>
 
-    <section class="block">
+    <section class="block reveal" id="how">
       <h2>Как это работает</h2>
       <p class="lead">Три простых шага от выбора до заявки.</p>
       <div class="steps">
@@ -164,7 +254,7 @@ footer b{color:var(--muted)}
       </div>
     </section>
 
-    <section class="block">
+    <section class="block reveal" id="faq">
       <h2>Как выбрать займ онлайн</h2>
       <p class="lead">Короткие ответы на частые вопросы.</p>
       <details>
@@ -197,19 +287,74 @@ footer b{color:var(--muted)}
 </footer>
 
 <script>
+(function () {
+  var box = document.getElementById('cards');
+  var cards = Array.prototype.slice.call(box.querySelectorAll('.card'));
   var input = document.getElementById('search');
-  var cards = document.querySelectorAll('#cards .card');
+  var sortEl = document.getElementById('sort');
+  var chips = document.querySelectorAll('#chips .chip');
   var empty = document.getElementById('empty');
-  input.addEventListener('input', function () {
+  var count = document.getElementById('count');
+  var filter = 'all';
+
+  function plural(n) {
+    var m10 = n % 10, m100 = n % 100;
+    if (m10 === 1 && m100 !== 11) return 'предложение';
+    if (m10 >= 2 && m10 <= 4 && (m100 < 12 || m100 > 14)) return 'предложения';
+    return 'предложений';
+  }
+
+  function apply() {
     var q = input.value.toLowerCase().trim();
+    var mode = sortEl.value;
+    var list = cards.slice();
+    list.sort(function (a, b) {
+      var A = +a.dataset.amount, B = +b.dataset.amount;
+      if (mode === 'desc') return B - A || a.dataset.i - b.dataset.i;
+      if (mode === 'asc') return A - B || a.dataset.i - b.dataset.i;
+      return a.dataset.i - b.dataset.i;
+    });
     var shown = 0;
-    cards.forEach(function (c) {
-      var hit = c.textContent.toLowerCase().indexOf(q) !== -1;
+    list.forEach(function (c) {
+      var amount = +c.dataset.amount;
+      var okText = c.textContent.toLowerCase().indexOf(q) !== -1;
+      var okF = filter === 'all' || (filter === 'low' && amount <= 50000) || (filter === 'high' && amount > 50000);
+      var hit = okText && okF;
       c.style.display = hit ? '' : 'none';
       if (hit) shown++;
+      box.appendChild(c);
     });
     empty.style.display = shown ? 'none' : 'block';
+    count.textContent = shown + ' ' + plural(shown);
+  }
+
+  input.addEventListener('input', apply);
+  sortEl.addEventListener('change', apply);
+  chips.forEach(function (ch) {
+    ch.addEventListener('click', function () {
+      chips.forEach(function (x) { x.classList.remove('on'); });
+      ch.classList.add('on');
+      filter = ch.dataset.f;
+      apply();
+    });
   });
+  apply();
+
+  var items = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+      });
+    }, { threshold: 0.08 });
+    items.forEach(function (el, i) {
+      el.style.transitionDelay = (el.classList.contains('card') ? (i % 3) * 70 : 0) + 'ms';
+      io.observe(el);
+    });
+  } else {
+    items.forEach(function (el) { el.classList.add('in'); });
+  }
+})();
 </script>
 
 </body>
