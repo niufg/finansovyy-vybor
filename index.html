@@ -1,360 +1,1722 @@
+
 <!DOCTYPE html>
 <html lang="ru">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#0b0e17">
-<title>Каталог займов онлайн — сравнение предложений | Финансовый выбор</title>
-<meta name="description" content="Каталог онлайн-займов: сравните предложения, изучите условия и выберите подходящий вариант. Информация носит справочный характер.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+
+<title>Финансовый выбор — каталог микрозаймов</title>
+<meta name="description" content="Каталог предложений микрофинансовых организаций. Сравните суммы, изучите условия и выберите подходящий вариант.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://finansovyy-vybor.vercel.app/">
-  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ru_RU">
-<meta property="og:site_name" content="Финансовый выбор">
-<meta property="og:title" content="Каталог займов онлайн — Финансовый выбор">
-<meta property="og:description" content="Сравните предложения по займам и выберите подходящий вариант.">
-<meta property="og:url" content="https://finansovyy-vybor.vercel.app/">
-
-<meta name="google-site-verification" content="C7rR9v-XVU3rY0RDnZ59G7Q7bkltcIF9P00S2RpOahY" />
-<meta name="yandex-verification" content="5228c476c8b3d51d" />
-
-<script>document.documentElement.className+=' js';</script>
-
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
-{"@type":"Question","name":"Что такое микрозайм?","acceptedAnswer":{"@type":"Answer","text":"Это краткосрочный заём на небольшую сумму, который выдаёт микрофинансовая организация. Условия, ставку и срок определяет кредитор."}},
-{"@type":"Question","name":"На что смотреть при выборе?","acceptedAnswer":{"@type":"Answer","text":"Смотрите на полную стоимость займа (ПСК) и размер переплаты, срок и порядок возврата, штрафы за просрочку, возможность досрочного погашения и наличие организации в реестре Банка России."}},
-{"@type":"Question","name":"Гарантирует ли сайт одобрение?","acceptedAnswer":{"@type":"Answer","text":"Нет. Сайт лишь собирает предложения. Решение по заявке принимает кредитор."}},
-{"@type":"Question","name":"Что проверить перед подписанием договора?","acceptedAnswer":{"@type":"Answer","text":"Прочитайте договор целиком: сумму к возврату, график платежей, дополнительные услуги и условия продления."}}
-]}
-</script>
+<meta property="og:title" content="Финансовый выбор — каталог займов">
+<meta property="og:description" content="Сравните предложения микрофинансовых организаций.">
 
 <style>
-:root{--bg:#0b0e17;--panel:#141928;--panel2:#10141f;--line:#252c42;--text:#f2f4fb;--muted:#a3abc2;--a1:#7c8cff;--a2:#9b6bff}
-*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
-html{scroll-behavior:smooth;scroll-padding-top:76px}
-body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}
-.container{max-width:1040px;margin:auto;padding:0 18px}
-a{color:inherit}
+:root {
+  --green:#15965a;
+  --green-dark:#087443;
+  --green-light:#e8f7ee;
+  --yellow:#ffdc45;
+  --bg:#f6f8fa;
+  --white:#fff;
+  --text:#252b35;
+  --muted:#87909e;
+  --line:#e4e9ee;
+}
 
-/* header */
-header{position:sticky;top:0;z-index:20;background:rgba(11,14,23,.82);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 18px}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
-.mark{width:34px;height:34px;border-radius:11px;background:linear-gradient(135deg,var(--a1),var(--a2));display:grid;place-items:center;font-weight:800;font-size:17px;color:#fff;box-shadow:0 6px 18px rgba(124,140,255,.35)}
-.logo{font-size:19px;font-weight:800;letter-spacing:.2px}
-.logo span{color:var(--a1)}
-nav{display:flex;gap:4px}
-nav a{text-decoration:none;font-size:14px;color:var(--muted);padding:8px 12px;border-radius:10px;transition:background .2s,color .2s}
-nav a:hover{background:var(--panel);color:#fff}
+* {
+  box-sizing:border-box;
+  -webkit-tap-highlight-color:transparent;
+}
 
-/* hero */
-.hero{position:relative;text-align:center;padding:54px 0 26px;overflow:hidden}
-.hero::before{content:"";position:absolute;left:50%;top:-170px;width:620px;height:620px;transform:translateX(-50%);background:radial-gradient(circle,rgba(124,140,255,.26),transparent 65%);pointer-events:none}
-.hero .container{position:relative}
-.eyebrow{display:inline-block;font-size:12px;letter-spacing:.8px;text-transform:uppercase;color:var(--a1);background:rgba(124,140,255,.12);border:1px solid rgba(124,140,255,.28);padding:6px 12px;border-radius:999px;margin-bottom:16px}
-.hero h1{font-size:clamp(30px,7vw,48px);line-height:1.1;margin:0 0 14px;font-weight:800;letter-spacing:-.5px}
-.hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--a1),var(--a2));-webkit-background-clip:text;background-clip:text;color:transparent}
-.hero p{color:var(--muted);font-size:17px;max-width:540px;margin:0 auto}
-.searchwrap{position:relative;max-width:560px;margin:26px auto 0}
-.searchwrap svg{position:absolute;left:16px;top:50%;transform:translateY(-50%);width:20px;height:20px;stroke:var(--muted);fill:none;stroke-width:2;pointer-events:none}
-.search{width:100%;padding:16px 18px 16px 46px;border-radius:14px;border:1px solid var(--line);background:var(--panel);color:#fff;font-size:16px;outline:none;transition:border-color .2s,box-shadow .2s}
-.search::placeholder{color:#6f7892}
-.search:focus{border-color:var(--a1);box-shadow:0 0 0 4px rgba(124,140,255,.18)}
+html {
+  scroll-behavior:smooth;
+  scroll-padding-top:85px;
+}
 
-/* toolbar */
-.toolbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding:26px 0 6px}
-.chips{display:flex;flex-wrap:wrap;gap:8px}
-.chip{font:inherit;font-size:14px;color:var(--muted);background:var(--panel);border:1px solid var(--line);padding:9px 15px;border-radius:999px;cursor:pointer;transition:all .2s}
-.chip:hover{color:#fff;border-color:#3a4468}
-.chip.on{color:#fff;background:linear-gradient(135deg,var(--a1),var(--a2));border-color:transparent;font-weight:600}
-.meta{display:flex;align-items:center;gap:12px;font-size:14px;color:var(--muted)}
-.sort{font:inherit;font-size:14px;color:var(--text);background:var(--panel);border:1px solid var(--line);padding:9px 12px;border-radius:10px;outline:none;cursor:pointer}
+body {
+  margin:0;
+  background:var(--bg);
+  color:var(--text);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
+}
 
-/* cards */
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:18px;padding:16px 0 6px}
-.card{position:relative;background:linear-gradient(180deg,#171d2f,#111624);border:1px solid var(--line);border-radius:22px;padding:22px;display:flex;flex-direction:column;transition:transform .25s,border-color .25s,box-shadow .25s}
-.card::before{content:"";position:absolute;left:22px;right:22px;top:0;height:3px;border-radius:0 0 4px 4px;background:linear-gradient(90deg,var(--a1),var(--a2));opacity:.9}
-.card:hover{transform:translateY(-4px);border-color:#3a4468;box-shadow:0 16px 36px rgba(0,0,0,.38)}
-.head{display:flex;align-items:center;justify-content:space-between;gap:10px}
-.who{display:flex;align-items:center;gap:12px;min-width:0}
-.ava{flex:none;width:46px;height:46px;border-radius:14px;background:linear-gradient(135deg,rgba(124,140,255,.25),rgba(155,107,255,.25));border:1px solid rgba(124,140,255,.35);display:grid;place-items:center;font-weight:800;font-size:20px;color:#cfd5ff}
-.card h2{font-size:21px;margin:0;line-height:1.2}
-.tag{flex:none;font-size:10.5px;letter-spacing:.6px;text-transform:uppercase;color:var(--muted);border:1px solid var(--line);padding:3px 9px;border-radius:999px}
-.sum{margin:20px 0 4px;padding:16px;border-radius:16px;background:rgba(124,140,255,.07);border:1px solid rgba(124,140,255,.16)}
-.lbl{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.6px}
-.amount{font-size:31px;font-weight:800;letter-spacing:-.5px;background:linear-gradient(90deg,#fff,#c9d0ff);-webkit-background-clip:text;background-clip:text;color:transparent}
-.card ul{list-style:none;margin:14px 0 20px;padding:0;flex:1}
-.card li{position:relative;padding:6px 0 6px 28px;font-size:14px;color:var(--muted)}
-.card li::before{content:"✓";position:absolute;left:0;top:7px;width:19px;height:19px;border-radius:50%;background:rgba(124,140,255,.18);color:var(--a1);font-size:11px;font-weight:700;display:grid;place-items:center}
-.btn{display:flex;align-items:center;justify-content:center;gap:8px;background:linear-gradient(135deg,var(--a1),var(--a2));color:#fff;padding:15px;border-radius:13px;text-decoration:none;font-weight:700;font-size:16px;box-shadow:0 8px 22px rgba(124,140,255,.28);transition:filter .2s,transform .1s,box-shadow .2s}
-.btn:hover{filter:brightness(1.1);box-shadow:0 10px 26px rgba(124,140,255,.4)}
-.btn:active{transform:scale(.98)}
-.empty{display:none;text-align:center;color:var(--muted);padding:34px 0}
-.note{font-size:12px;color:#7f87a0;text-align:center;padding:10px 0 0}
+button,input,select {
+  font:inherit;
+}
 
-/* blocks */
-section.block{padding:44px 0 4px}
-.block h2{font-size:28px;margin:0 0 8px;letter-spacing:-.3px}
-.block>p.lead,.block .lead{color:var(--muted);margin:0 0 22px}
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
-.step{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:22px}
-.num{width:36px;height:36px;border-radius:11px;background:linear-gradient(135deg,var(--a1),var(--a2));display:grid;place-items:center;font-weight:800;margin-bottom:14px}
-.step h3{margin:0 0 6px;font-size:17px}
-.step p{margin:0;color:var(--muted);font-size:14px}
+button {
+  cursor:pointer;
+}
 
-details{background:var(--panel);border:1px solid var(--line);border-radius:15px;margin-bottom:10px;overflow:hidden;transition:border-color .2s}
-details[open]{border-color:#3a4468}
-summary{cursor:pointer;padding:18px 48px 18px 18px;font-weight:600;font-size:16px;list-style:none;position:relative}
-summary::-webkit-details-marker{display:none}
-summary::after{content:"+";position:absolute;right:18px;top:50%;transform:translateY(-50%);font-size:24px;color:var(--a1);transition:transform .2s}
-details[open] summary::after{transform:translateY(-50%) rotate(45deg)}
-details p{margin:0;padding:0 18px 18px;color:var(--muted);font-size:15px;line-height:1.7}
+.container {
+  max-width:1100px;
+  margin:auto;
+  padding:0 20px;
+}
 
-footer{margin-top:52px;border-top:1px solid var(--line);background:var(--panel2);text-align:center;padding:34px 18px 44px;color:#7f87a0;font-size:12px;line-height:1.85}
-footer b{color:var(--muted)}
+/* ШАПКА */
 
-/* reveal */
-.js .reveal{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}
-.js .reveal.in{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .reveal{opacity:1;transform:none;transition:none}.card,.btn{transition:none}}
-@media (max-width:560px){nav a{padding:8px 9px;font-size:13px}.logo{font-size:17px}.toolbar{padding-top:20px}}
+header {
+  background:white;
+  position:sticky;
+  top:0;
+  z-index:100;
+  border-bottom:1px solid var(--line);
+  box-shadow:0 3px 12px rgba(0,0,0,.035);
+}
+
+.header-inner {
+  height:76px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+}
+
+.header-left,
+.header-right {
+  display:flex;
+  align-items:center;
+  gap:15px;
+}
+
+.icon-btn {
+  width:43px;
+  height:43px;
+  border:0;
+  background:transparent;
+  display:grid;
+  place-items:center;
+  color:#303943;
+  border-radius:12px;
+  flex:none;
+}
+
+.icon-btn:hover {
+  background:#f2f5f4;
+}
+
+.icon-btn svg {
+  width:27px;
+  height:27px;
+  stroke:currentColor;
+  fill:none;
+  stroke-width:2;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+}
+
+.brand {
+  display:flex;
+  align-items:center;
+  gap:11px;
+  text-decoration:none;
+  color:var(--text);
+}
+
+.logo-mark {
+  width:48px;
+  height:48px;
+  border-radius:14px;
+  background:var(--yellow);
+  display:grid;
+  place-items:center;
+  font-size:29px;
+  font-weight:900;
+  color:#242a30;
+}
+
+.brand-name {
+  font-size:21px;
+  font-weight:900;
+  line-height:1.05;
+  letter-spacing:-.7px;
+}
+
+.brand-name span {
+  color:var(--green);
+}
+
+.header-menu {
+  display:none;
+  position:absolute;
+  top:76px;
+  left:0;
+  right:0;
+  padding:15px 20px;
+  background:white;
+  border-bottom:1px solid var(--line);
+  box-shadow:0 8px 18px rgba(0,0,0,.08);
+}
+
+.header-menu.open {
+  display:grid;
+  gap:12px;
+}
+
+.header-menu a {
+  text-decoration:none;
+  font-weight:700;
+  padding:8px;
+}
+
+/* ГЛАВНЫЙ БЛОК */
+
+.hero {
+  background:
+    radial-gradient(circle at 85% 20%,#e0f6e8,transparent 35%),
+    linear-gradient(180deg,#fff,#f8fbf9);
+  padding:43px 0 25px;
+}
+
+.hero-content {
+  max-width:760px;
+}
+
+.eyebrow {
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  padding:8px 14px;
+  border-radius:30px;
+  background:var(--green-light);
+  color:var(--green-dark);
+  font-size:13px;
+  font-weight:800;
+  margin-bottom:13px;
+}
+
+.eyebrow span {
+  font-size:18px;
+}
+
+h1 {
+  font-size:clamp(29px,5vw,43px);
+  line-height:1.17;
+  letter-spacing:-1.3px;
+  margin:0 0 15px;
+  font-weight:850;
+}
+
+.hero p {
+  color:#626c78;
+  font-size:17px;
+  line-height:1.55;
+  margin:0;
+  max-width:700px;
+}
+
+.hero-more {
+  display:none;
+  margin-top:12px;
+  color:#626c78;
+  font-size:15px;
+}
+
+.hero-more.open {
+  display:block;
+}
+
+.expand-btn {
+  margin-top:12px;
+  padding:5px 0;
+  border:0;
+  background:none;
+  color:#66839a;
+  font-size:15px;
+  font-weight:600;
+}
+
+/* ФИЛЬТРЫ */
+
+.filters-section {
+  background:white;
+  padding:20px 0 14px;
+}
+
+.filters {
+  display:flex;
+  align-items:center;
+  gap:10px;
+  overflow-x:auto;
+  scrollbar-width:none;
+  padding-bottom:5px;
+}
+
+.filters::-webkit-scrollbar {
+  display:none;
+}
+
+.filter {
+  flex:none;
+  padding:13px 22px;
+  border:0;
+  border-radius:30px;
+  background:#f1f4f6;
+  color:#414952;
+  font-size:15px;
+  font-weight:600;
+  white-space:nowrap;
+  transition:.2s;
+}
+
+.filter.active {
+  background:#dff5e7;
+  color:#086d40;
+}
+
+.filter:hover {
+  background:#e4f3e9;
+}
+
+.filter-tools {
+  display:flex;
+  align-items:center;
+  gap:8px;
+  flex:none;
+}
+
+.tool-button {
+  width:48px;
+  height:48px;
+  border:1px solid var(--line);
+  background:white;
+  border-radius:14px;
+  display:grid;
+  place-items:center;
+  color:#343d47;
+}
+
+.tool-button svg {
+  width:23px;
+  height:23px;
+  stroke:currentColor;
+  fill:none;
+  stroke-width:2;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+}
+
+.search-panel {
+  display:none;
+  padding-top:13px;
+}
+
+.search-panel.open {
+  display:block;
+}
+
+.search-panel input {
+  width:100%;
+  padding:14px 16px;
+  border:1px solid var(--line);
+  border-radius:13px;
+  outline:none;
+  font-size:16px;
+  background:#f8fafb;
+}
+
+.search-panel input:focus {
+  border-color:var(--green);
+}
+
+/* КАТАЛОГ */
+
+.catalog {
+  padding:18px 0 30px;
+}
+
+.catalog-top {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:15px;
+  gap:10px;
+}
+
+.catalog-title {
+  font-size:19px;
+  font-weight:850;
+}
+
+.count {
+  font-size:13px;
+  color:var(--muted);
+  white-space:nowrap;
+}
+
+.sort-panel {
+  margin-bottom:15px;
+}
+
+.sort-panel select {
+  border:1px solid var(--line);
+  border-radius:10px;
+  background:white;
+  padding:10px 12px;
+  color:#59636d;
+  font-size:13px;
+  outline:none;
+}
+
+/* КАРТОЧКИ */
+
+.cards {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:15px;
+}
+
+.card {
+  background:white;
+  border:1.5px solid var(--line);
+  border-radius:19px;
+  padding:17px;
+  display:flex;
+  flex-direction:column;
+  min-width:0;
+  box-shadow:0 5px 18px rgba(26,45,36,.035);
+  transition:.2s;
+}
+
+.card:hover {
+  border-color:#c8dfd0;
+  box-shadow:0 9px 24px rgba(26,45,36,.08);
+  transform:translateY(-2px);
+}
+
+.card[hidden] {
+  display:none;
+}
+
+.card-head {
+  display:flex;
+  align-items:center;
+  gap:11px;
+  min-height:49px;
+}
+
+.card-logo {
+  width:48px;
+  height:48px;
+  flex:none;
+  display:grid;
+  place-items:center;
+  border-radius:13px;
+  background:#e8f5ed;
+  color:var(--green);
+  font-size:23px;
+  font-weight:900;
+}
+
+.card-logo.blue {
+  background:#e8f0ff;
+  color:#377ce8;
+}
+
+.card-logo.pink {
+  background:#fff0f5;
+  color:#e65a8a;
+}
+
+.card-logo.red {
+  background:#ffedf0;
+  color:#ed5365;
+}
+
+.card-logo.orange {
+  background:#fff3e5;
+  color:#e18a28;
+}
+
+.card-name {
+  font-size:17px;
+  line-height:1.2;
+  font-weight:850;
+  overflow-wrap:anywhere;
+  margin:0;
+}
+
+.rating {
+  display:flex;
+  align-items:center;
+  gap:5px;
+  color:#616977;
+  font-size:14px;
+  margin-top:5px;
+}
+
+.star {
+  color:#ffc928;
+  font-size:20px;
+}
+
+.tag {
+  display:inline-flex;
+  align-self:flex-start;
+  padding:7px 12px;
+  border-radius:30px;
+  background:#eaf8ef;
+  color:#237348;
+  font-size:12px;
+  font-weight:700;
+  margin:14px 0 11px;
+}
+
+.details {
+  display:grid;
+  gap:7px;
+  margin-bottom:15px;
+}
+
+.detail {
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-start;
+  gap:7px;
+  font-size:13px;
+  line-height:1.3;
+}
+
+.detail span:first-child {
+  color:#929baa;
+  flex:none;
+}
+
+.detail span:last-child {
+  text-align:right;
+  font-weight:600;
+  overflow-wrap:anywhere;
+}
+
+.card-bottom {
+  display:grid;
+  grid-template-columns:44px minmax(0,1fr);
+  gap:9px;
+  margin-top:auto;
+}
+
+.info-btn {
+  border:1px solid var(--line);
+  background:white;
+  color:#39424b;
+  border-radius:12px;
+  font-size:21px;
+  font-weight:700;
+}
+
+.get-btn {
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:5px;
+  min-width:0;
+  text-decoration:none;
+  border:0;
+  background:var(--green);
+  color:white;
+  border-radius:12px;
+  padding:13px 7px;
+  font-size:15px;
+  font-weight:850;
+  transition:.2s;
+}
+
+.get-btn:hover {
+  background:var(--green-dark);
+}
+
+.get-btn:active {
+  transform:scale(.98);
+}
+
+.empty {
+  display:none;
+  padding:35px 15px;
+  text-align:center;
+  color:var(--muted);
+  background:white;
+  border-radius:15px;
+}
+
+/* ПРЕДУПРЕЖДЕНИЕ */
+
+.disclaimer {
+  display:flex;
+  align-items:center;
+  gap:12px;
+  padding:15px 17px;
+  background:#e8f7ee;
+  border:1px solid #d0edda;
+  border-radius:17px;
+  color:#315d45;
+  font-size:13px;
+  line-height:1.45;
+  margin:15px 0 25px;
+}
+
+.disclaimer-icon {
+  width:35px;
+  height:35px;
+  border-radius:50%;
+  flex:none;
+  display:grid;
+  place-items:center;
+  background:var(--green);
+  color:white;
+  font-size:19px;
+  font-weight:900;
+}
+
+/* ДОПОЛНИТЕЛЬНЫЕ БЛОКИ */
+
+.info-section {
+  background:white;
+  padding:38px 0;
+  border-top:1px solid var(--line);
+}
+
+.section-title {
+  font-size:25px;
+  font-weight:850;
+  margin:0 0 18px;
+}
+
+.steps {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:15px;
+}
+
+.step {
+  background:#f7faf8;
+  border:1px solid var(--line);
+  padding:19px;
+  border-radius:16px;
+}
+
+.step-number {
+  width:34px;
+  height:34px;
+  display:grid;
+  place-items:center;
+  background:#dff4e7;
+  color:var(--green-dark);
+  border-radius:11px;
+  font-weight:850;
+  margin-bottom:12px;
+}
+
+.step h3 {
+  font-size:15px;
+  margin:0 0 7px;
+}
+
+.step p {
+  color:#78838e;
+  font-size:13px;
+  margin:0;
+  line-height:1.5;
+}
+
+.faq {
+  padding:38px 0;
+}
+
+.faq details {
+  background:white;
+  border:1px solid var(--line);
+  border-radius:13px;
+  margin-bottom:10px;
+  overflow:hidden;
+}
+
+.faq summary {
+  padding:16px;
+  font-weight:750;
+  font-size:15px;
+  cursor:pointer;
+}
+
+.faq details p {
+  padding:0 16px 16px;
+  color:#707b87;
+  font-size:14px;
+  line-height:1.6;
+  margin:0;
+}
+
+footer {
+  background:#202a31;
+  color:#c2cbd0;
+  padding:28px 0;
+  font-size:12px;
+  line-height:1.8;
+  text-align:center;
+}
+
+footer strong {
+  color:white;
+}
+
+/* ДИАЛОГ */
+
+.modal {
+  display:none;
+  position:fixed;
+  inset:0;
+  z-index:200;
+  background:rgba(15,25,20,.55);
+  align-items:center;
+  justify-content:center;
+  padding:20px;
+}
+
+.modal.open {
+  display:flex;
+}
+
+.modal-content {
+  width:100%;
+  max-width:400px;
+  background:white;
+  padding:25px;
+  border-radius:20px;
+  box-shadow:0 20px 60px #0003;
+}
+
+.modal-content h3 {
+  margin:0 0 12px;
+  font-size:21px;
+}
+
+.modal-content p {
+  color:#66716b;
+  line-height:1.6;
+  font-size:14px;
+}
+
+.modal-close {
+  width:100%;
+  padding:13px;
+  background:var(--green);
+  border:0;
+  border-radius:12px;
+  color:white;
+  font-weight:800;
+}
+
+/* МОБИЛЬНАЯ ВЕРСИЯ */
+
+@media(max-width:600px) {
+  .container {
+    padding:0 14px;
+  }
+
+  .header-inner {
+    height:68px;
+  }
+
+  .header-left,
+  .header-right {
+    gap:5px;
+  }
+
+  .brand {
+    gap:9px;
+  }
+
+  .logo-mark {
+    width:43px;
+    height:43px;
+    font-size:25px;
+    border-radius:12px;
+  }
+
+  .brand-name {
+    font-size:17px;
+  }
+
+  .icon-btn {
+    width:37px;
+    height:42px;
+  }
+
+  .icon-btn svg {
+    width:25px;
+    height:25px;
+  }
+
+  .header-menu {
+    top:68px;
+  }
+
+  .hero {
+    padding:28px 0 20px;
+  }
+
+  h1 {
+    font-size:29px;
+    letter-spacing:-.8px;
+  }
+
+  .hero p {
+    font-size:15px;
+  }
+
+  .filters-section {
+    padding:13px 0 8px;
+  }
+
+  .filters {
+    gap:8px;
+  }
+
+  .filter {
+    padding:12px 17px;
+    font-size:14px;
+  }
+
+  .tool-button {
+    width:43px;
+    height:43px;
+  }
+
+  .catalog {
+    padding-top:12px;
+  }
+
+  .cards {
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:10px;
+  }
+
+  .card {
+    padding:12px;
+    border-radius:17px;
+  }
+
+  .card-head {
+    gap:8px;
+  }
+
+  .card-logo {
+    width:43px;
+    height:43px;
+    border-radius:11px;
+    font-size:21px;
+  }
+
+  .card-name {
+    font-size:15px;
+  }
+
+  .rating {
+    font-size:13px;
+  }
+
+  .tag {
+    font-size:11px;
+    padding:6px 9px;
+    margin:12px 0 10px;
+  }
+
+  .detail {
+    font-size:12px;
+    gap:4px;
+  }
+
+  .details {
+    gap:6px;
+  }
+
+  .card-bottom {
+    grid-template-columns:38px minmax(0,1fr);
+    gap:6px;
+  }
+
+  .get-btn {
+    font-size:13px;
+    padding:12px 4px;
+  }
+
+  .info-btn {
+    font-size:18px;
+  }
+
+  .steps {
+    grid-template-columns:1fr;
+  }
+
+  .section-title {
+    font-size:22px;
+  }
+
+  .disclaimer {
+    font-size:12px;
+    padding:12px;
+  }
+}
+
+@media(max-width:360px) {
+  .brand-name {
+    font-size:15px;
+  }
+
+  .card {
+    padding:9px;
+  }
+
+  .card-name {
+    font-size:13px;
+  }
+
+  .detail {
+    font-size:11px;
+  }
+
+  .get-btn {
+    font-size:12px;
+  }
+}
 </style>
 </head>
+
 <body>
 
 <header>
-  <div class="container bar">
-    <a class="brand" href="#top" aria-label="Финансовый выбор">
-      <div class="mark">₽</div>
-      <div class="logo">Финансовый <span>выбор</span></div>
-    </a>
-    <nav>
-      <a href="#offers">Займы</a>
-      <a href="#how">Как это работает</a>
-      <a href="#faq">Вопросы</a>
-    </nav>
+  <div class="container header-inner">
+
+    <div class="header-left">
+
+      <button class="icon-btn" id="menuButton"
+        aria-label="Открыть меню">
+        <svg viewBox="0 0 24 24">
+          <path d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+      </button>
+
+      <a href="#top" class="brand">
+        <div class="logo-mark">₽</div>
+        <div class="brand-name">
+          Финансовый<br><span>выбор</span>
+        </div>
+      </a>
+
+    </div>
+
+    <div class="header-right">
+
+      <button class="icon-btn" id="filterButton"
+        aria-label="Перейти к фильтрам">
+        <svg viewBox="0 0 24 24">
+          <path d="M4 6h12M4 12h16M4 18h10"/>
+          <path d="M19 15v6M16 18h6"/>
+        </svg>
+      </button>
+
+      <button class="icon-btn" id="searchButton"
+        aria-label="Поиск">
+        <svg viewBox="0 0 24 24">
+          <circle cx="10.8" cy="10.8" r="7"/>
+          <path d="m16 16 5 5"/>
+        </svg>
+      </button>
+
+    </div>
+
   </div>
+
+  <nav class="header-menu" id="headerMenu">
+    <a href="#offers">Все предложения</a>
+    <a href="#how">Как это работает</a>
+    <a href="#faq">Частые вопросы</a>
+  </nav>
 </header>
 
 <main id="top">
-  <section class="hero">
-    <div class="container">
-      <span class="eyebrow">Каталог предложений</span>
-      <h1>Каталог <em>займов</em> онлайн</h1>
-      <p>Сравните предложения и выберите подходящий вариант.</p>
-      <div class="searchwrap">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5" stroke-linecap="round"/></svg>
-        <input class="search" id="search" type="search" placeholder="Поиск по названию" aria-label="Поиск по названию">
+
+<section class="hero">
+  <div class="container">
+
+    <div class="hero-content">
+
+      <div class="eyebrow">
+        <span>✓</span> Каталог предложений
+      </div>
+
+      <h1>Микрофинансовые организации (МФО)</h1>
+
+      <p>
+        Здесь собраны предложения микрофинансовых организаций.
+        Сравните доступные суммы, изучите условия и выберите
+        подходящий вариант.
+      </p>
+
+      <div class="hero-more" id="heroMore">
+        Перед оформлением обязательно проверьте полную стоимость
+        займа, срок возврата, график платежей и сведения
+        об организации в реестре Банка России.
+      </div>
+
+      <button class="expand-btn" id="expandButton">
+        Развернуть ⌄
+      </button>
+
+    </div>
+  </div>
+</section>
+
+<section class="filters-section" id="filterSection">
+  <div class="container">
+
+    <div class="filters">
+
+      <div class="filter-tools">
+        <button class="tool-button" id="quickFilter"
+          aria-label="Показать все предложения">
+          <svg viewBox="0 0 24 24">
+            <path d="M4 6h16M4 12h16M4 18h16"/>
+            <circle cx="9" cy="6" r="2" fill="white"/>
+            <circle cx="15" cy="12" r="2" fill="white"/>
+            <circle cx="8" cy="18" r="2" fill="white"/>
+          </svg>
+        </button>
+      </div>
+
+      <button class="filter active" data-filter="all">
+        Все займы
+      </button>
+
+      <button class="filter" data-filter="online">
+        Займ онлайн
+      </button>
+
+      <button class="filter" data-filter="low">
+        До 50 000 ₽
+      </button>
+
+      <button class="filter" data-filter="high">
+        Свыше 50 000 ₽
+      </button>
+
+    </div>
+
+    <div class="search-panel" id="searchPanel">
+      <input id="searchInput" type="search"
+        placeholder="Введите название организации...">
+    </div>
+
+  </div>
+</section>
+
+<section class="catalog" id="offers">
+  <div class="container">
+
+    <div class="catalog-top">
+      <div class="catalog-title">Все предложения</div>
+      <div class="count" id="count">7 предложений</div>
+    </div>
+
+    <div class="sort-panel">
+      <select id="sortSelect" aria-label="Сортировка">
+        <option value="default">По умолчанию</option>
+        <option value="desc">Сначала большая сумма</option>
+        <option value="asc">Сначала меньшая сумма</option>
+      </select>
+    </div>
+
+    <div class="cards" id="cards">
+
+      <!-- 1. ПРОСТОЙ ВОПРОС -->
+
+      <article class="card"
+        data-name="Простой вопрос"
+        data-amount="30000"
+        data-type="online"
+        data-order="1">
+
+        <div class="card-head">
+          <div class="card-logo">П</div>
+          <div>
+            <h3 class="card-name">Простой вопрос</h3>
+            <div class="rating">
+              <span class="star">★</span> 4.5
+            </div>
+          </div>
+        </div>
+
+        <div class="tag">Займ онлайн</div>
+
+        <div class="details">
+          <div class="detail">
+            <span>Сумма до</span>
+            <span>30 000 ₽</span>
+          </div>
+          <div class="detail">
+            <span>Срок</span>
+            <span>На сайте МФО</span>
+          </div>
+          <div class="detail">
+            <span>ПСК</span>
+            <span>По условиям МФО</span>
+          </div>
+          <div class="detail">
+            <span>Ставка</span>
+            <span>По договору</span>
+          </div>
+        </div>
+
+        <div class="card-bottom">
+          <button class="info-btn" data-info="Простой вопрос"
+            aria-label="Информация">ⓘ</button>
+          <a class="get-btn"
+            href="https://order.zaim-srochno24.ru/click/89cf3ed8e519bf7eb49b6541316e041b"
+            target="_blank" rel="nofollow sponsored noopener">
+            Получить →
+          </a>
+        </div>
+      </article>
+
+      <!-- 2. УМНЫЕ НАЛИЧНЫЕ -->
+
+      <article class="card"
+        data-name="Умные наличные"
+        data-amount="50000"
+        data-type="online"
+        data-order="2">
+
+        <div class="card-head">
+          <div class="card-logo blue">У</div>
+          <div>
+            <h3 class="card-name">Умные наличные</h3>
+            <div class="rating">
+              <span class="star">★</span> 4.6
+            </div>
+          </div>
+        </div>
+
+        <div class="tag">Займ онлайн</div>
+
+        <div class="details">
+          <div class="detail">
+            <span>Сумма до</span>
+            <span>50 000 ₽</span>
+          </div>
+          <div class="detail">
+            <span>Срок</span>
+            <span>На сайте МФО</span>
+          </div>
+          <div class="detail">
+            <span>ПСК</span>
+            <span>По условиям МФО</span>
+          </div>
+          <div class="detail">
+            <span>Ставка</span>
+            <span>По договору</span>
+          </div>
+        </div>
+
+        <div class="card-bottom">
+          <button class="info-btn" data-info="Умные наличные"
+            aria-label="Информация">ⓘ</button>
+          <a class="get-btn"
+            href="https://order.zaim-srochno24.ru/click/1aae49321552cdb71984ff57b02d2c0f"
+            target="_blank" rel="nofollow sponsored noopener">
+            Получить →
+          </a>
+        </div>
+      </article>
+
+      <!-- 3. СРОЧНО ЗАЙМ -->
+
+      <article class="card"
+        data-name="Срочно займ"
+        data-amount="100000"
+        data-type="online"
+        data-order="3">
+
+        <div class="card-head">
+          <div class="card-logo orange">С</div>
+          <div>
+            <h3 class="card-name">Срочно займ</h3>
+            <div class="rating">
+              <span class="star">★</span> 4.5
+            </div>
+          </div>
+        </div>
+
+        <div class="tag">Займ онлайн</div>
+
+        <div class="details">
+          <div class="detail">
+            <span>Сумма до</span>
+            <span>100 000 ₽</span>
+          </div>
+          <div class="detail">
+            <span>Срок</span>
+            <span>На сайте МФО</span>
+          </div>
+          <div class="detail">
+            <span>ПСК</span>
+            <span>По условиям МФО</span>
+          </div>
+          <div class="detail">
+            <span>Ставка</span>
+            <span>По договору</span>
+          </div>
+        </div>
+
+        <div class="card-bottom">
+          <button class="info-btn" data-info="Срочно займ"
+            aria-label="Информация">ⓘ</button>
+          <a class="get-btn"
+            href="https://order.zaim-srochno24.ru/click/1df5df6e4ec1c7f3215ebc38f9480841"
+            target="_blank" rel="nofollow sponsored noopener">
+            Получить →
+          </a>
+        </div>
+      </article>
+
+      <!-- 4. ЗАЙМЕР -->
+
+      <article class="card"
+        data-name="Займер"
+        data-amount="65000"
+        data-type="online"
+        data-order="4">
+
+        <div class="card-head">
+          <div class="card-logo blue">З</div>
+          <div>
+            <h3 class="card-name">Займер</h3>
+            <div class="rating">
+              <span class="star">★</span> 4.7
+            </div>
+          </div>
+        </div>
+
+        <div class="tag">Займ онлайн</div>
+
+        <div class="details">
+          <div class="detail">
+            <span>Сумма до</span>
+            <span>65 000 ₽</span>
+          </div>
+          <div class="detail">
+            <span>Срок</span>
+            <span>На сайте МФО</span>
+          </div>
+          <div class="detail">
+            <span>ПСК</span>
+            <span>По условиям МФО</span>
+          </div>
+          <div class="detail">
+            <span>Ставка</span>
+            <span>По договору</span>
+          </div>
+        </div>
+
+        <div class="card-bottom">
+          <button class="info-btn" data-info="Займер"
+            aria-label="Информация">ⓘ</button>
+          <a class="get-btn"
+            href="https://order.zaim-srochno24.ru/click/48f2f7bd3032f7d5bd2664595f78e1da"
+            target="_blank" rel="nofollow sponsored noopener">
+            Получить →
+          </a>
+        </div>
+      </article>
+
+      <!-- 5. КАПИТАЛИНА -->
+
+      <article class="card"
+        data-name="Капиталина"
+        data-amount="50000"
+        data-type="online"
+        data-order="5">
+
+        <div class="card-head">
+          <div class="card-logo pink">К</div>
+          <div>
+            <h3 class="card-name">Капиталина</h3>
+            <div class="rating">
+              <span class="star">★</span> 4.5
+            </div>
+          </div>
+        </div>
+
+        <div class="tag">Займ онлайн</div>
+
+        <div class="details">
+          <div class="detail">
+            <span>Сумма до</span>
+            <span>50 000 ₽</span>
+          </div>
+          <div class="detail">
+            <span>Срок</span>
+            <span>На сайте МФО</span>
+          </div>
+          <div class="detail">
+            <span>ПСК</span>
+            <span>По условиям МФО</span>
+          </div>
+          <div class="detail">
+            <span>Ставка</span>
+            <span>По договору</span>
+          </div>
+        </div>
+
+        <div class="card-bottom">
+          <button class="info-btn" data-info="Капиталина"
+            aria-label="Информация">ⓘ</button>
+          <a class="get-btn"
+            href="https://order.zaim-srochno24.ru/click/7e3060fa5e94a2d9050938146f508fdd"
+            target="_blank" rel="nofollow sponsored noopener">
+            Получить →
+          </a>
+        </div>
+      </article>
+
+      <!-- 6. НЕБУС -->
+
+      <article class="card"
+        data-name="Небус"
+        data-amount="300000"
+        data-type="online"
+        data-order="6">
+
+        <div class="card-head">
+          <div class="card-logo blue">Н</div>
+          <div>
+            <h3 class="card-name">Небус</h3>
+            <div class="rating">
+              <span class="star">★</span> —
+            </div>
+          </div>
+        </div>
+
+        <div class="tag">Займ онлайн</div>
+
+        <div class="details">
+          <div class="detail">
+            <span>Сумма до</span>
+            <span>300 000 ₽</span>
+          </div>
+          <div class="detail">
+            <span>Срок</span>
+            <span>На сайте МФО</span>
+          </div>
+          <div class="detail">
+            <span>ПСК</span>
+            <span>По условиям МФО</span>
+          </div>
+          <div class="detail">
+            <span>Ставка</span>
+            <span>По договору</span>
+          </div>
+        </div>
+
+        <div class="card-bottom">
+          <button class="info-btn" data-info="Небус"
+            aria-label="Информация">ⓘ</button>
+          <a class="get-btn"
+            href="https://order.zaim-srochno24.ru/click/f5d818eb3b8d6e108b8c1fe3521cbd30"
+            target="_blank" rel="nofollow sponsored noopener">
+            Получить →
+          </a>
+        </div>
+      </article>
+
+      <!-- 7. БАННИ МАНИ -->
+
+      <article class="card"
+        data-name="Банни Мани"
+        data-amount="50000"
+        data-type="online"
+        data-order="7">
+
+        <div class="card-head">
+          <div class="card-logo pink">🐰</div>
+          <div>
+            <h3 class="card-name">Банни Мани</h3>
+            <div class="rating">
+              <span class="star">★</span> —
+            </div>
+          </div>
+        </div>
+
+        <div class="tag">Займ онлайн</div>
+
+        <div class="details">
+          <div class="detail">
+            <span>Сумма до</span>
+            <span>50 000 ₽</span>
+          </div>
+          <div class="detail">
+            <span>Срок</span>
+            <span>На сайте МФО</span>
+          </div>
+          <div class="detail">
+            <span>ПСК</span>
+            <span>По условиям МФО</span>
+          </div>
+          <div class="detail">
+            <span>Ставка</span>
+            <span>По договору</span>
+          </div>
+        </div>
+
+        <div class="card-bottom">
+          <button class="info-btn" data-info="Банни Мани"
+            aria-label="Информация">ⓘ</button>
+          <a class="get-btn"
+            href="https://order.zaim-srochno24.ru/click/59586baf3a1fd53bc83f2ff252dda9b5"
+            target="_blank" rel="nofollow sponsored noopener">
+            Получить →
+          </a>
+        </div>
+      </article>
+
+    </div>
+
+    <div class="empty" id="empty">
+      Ничего не найдено. Попробуйте изменить запрос.
+    </div>
+
+    <div class="disclaimer">
+      <div class="disclaimer-icon">✓</div>
+      <div>
+        Указана максимальная сумма. Итоговые условия,
+        ставка и решение по заявке определяются кредитором.
       </div>
     </div>
-  </section>
 
-  <div class="container">
-    <section id="offers">
-      <div class="toolbar reveal">
-        <div class="chips" id="chips">
-          <button class="chip on" data-f="all" type="button">Все</button>
-          <button class="chip" data-f="low" type="button">До 50 000 ₽</button>
-          <button class="chip" data-f="high" type="button">Свыше 50 000 ₽</button>
-        </div>
-        <div class="meta">
-          <span id="count">Предложений: 5</span>
-          <select class="sort" id="sort" aria-label="Сортировка">
-            <option value="def">По умолчанию</option>
-            <option value="desc">Сумма: по убыванию</option>
-            <option value="asc">Сумма: по возрастанию</option>
-          </select>
-        </div>
-      </div>
-
-      <div class="cards" id="cards">
-        <article class="card reveal" data-amount="30000" data-i="1">
-          <div class="head">
-            <div class="who"><div class="ava">П</div><h2>Простой вопрос</h2></div>
-            <span class="tag">Реклама</span>
-          </div>
-          <div class="sum"><div class="lbl">Сумма</div><div class="amount">до 30 000 ₽</div></div>
-          <ul>
-            <li>Заявка онлайн</li>
-            <li>Срок и ставка указаны на сайте кредитора</li>
-            <li>Изучите условия до оформления</li>
-          </ul>
-          <a class="btn" href="https://order.zaim-srochno24.ru/click/89cf3ed8e519bf7eb49b6541316e041b" target="_blank" rel="nofollow sponsored noopener">Перейти к предложению →</a>
-        </article>
-
-        <article class="card reveal" data-amount="50000" data-i="2">
-          <div class="head">
-            <div class="who"><div class="ava">У</div><h2>Умные наличные</h2></div>
-            <span class="tag">Реклама</span>
-          </div>
-          <div class="sum"><div class="lbl">Сумма</div><div class="amount">до 50 000 ₽</div></div>
-          <ul>
-            <li>Заявка онлайн</li>
-            <li>Срок и ставка указаны на сайте кредитора</li>
-            <li>Изучите условия до оформления</li>
-          </ul>
-          <a class="btn" href="https://order.zaim-srochno24.ru/click/1aae49321552cdb71984ff57b02d2c0f" target="_blank" rel="nofollow sponsored noopener">Перейти к предложению →</a>
-        </article>
-
-        <article class="card reveal" data-amount="100000" data-i="3">
-          <div class="head">
-            <div class="who"><div class="ava">С</div><h2>Срочно займ</h2></div>
-            <span class="tag">Реклама</span>
-          </div>
-          <div class="sum"><div class="lbl">Сумма</div><div class="amount">до 100 000 ₽</div></div>
-          <ul>
-            <li>Заявка онлайн</li>
-            <li>Срок и ставка указаны на сайте кредитора</li>
-            <li>Изучите условия до оформления</li>
-          </ul>
-          <a class="btn" href="https://order.zaim-srochno24.ru/click/1df5df6e4ec1c7f3215ebc38f9480841" target="_blank" rel="nofollow sponsored noopener">Перейти к предложению →</a>
-        </article>
-
-        <article class="card reveal" data-amount="65000" data-i="4">
-          <div class="head">
-            <div class="who"><div class="ava">З</div><h2>Займер</h2></div>
-            <span class="tag">Реклама</span>
-          </div>
-          <div class="sum"><div class="lbl">Сумма</div><div class="amount">до 65 000 ₽</div></div>
-          <ul>
-            <li>Заявка онлайн</li>
-            <li>Срок и ставка указаны на сайте кредитора</li>
-            <li>Изучите условия до оформления</li>
-          </ul>
-          <a class="btn" href="https://order.zaim-srochno24.ru/click/48f2f7bd3032f7d5bd2664595f78e1da" target="_blank" rel="nofollow sponsored noopener">Перейти к предложению →</a>
-        </article>
-
-        <article class="card reveal" data-amount="50000" data-i="5">
-          <div class="head">
-            <div class="who"><div class="ava">К</div><h2>Капиталина</h2></div>
-            <span class="tag">Реклама</span>
-          </div>
-          <div class="sum"><div class="lbl">Сумма</div><div class="amount">до 50 000 ₽</div></div>
-          <ul>
-            <li>Заявка онлайн</li>
-            <li>Срок и ставка указаны на сайте кредитора</li>
-            <li>Изучите условия до оформления</li>
-          </ul>
-          <a class="btn" href="https://order.zaim-srochno24.ru/click/7e3060fa5e94a2d9050938146f508fdd" target="_blank" rel="nofollow sponsored noopener">Перейти к предложению →</a>
-        </article>
-      </div>
-      <div class="empty" id="empty">Ничего не найдено. Попробуйте другой запрос или фильтр.</div>
-      <p class="note">Указана максимальная сумма. Итоговые условия определяет кредитор.</p>
-    </section>
-
-    <section class="block reveal" id="how">
-      <h2>Как это работает</h2>
-      <p class="lead">Три простых шага от выбора до заявки.</p>
-      <div class="steps">
-        <div class="step"><div class="num">1</div><h3>Выберите предложение</h3><p>Сравните суммы и перейдите к подходящему варианту.</p></div>
-        <div class="step"><div class="num">2</div><h3>Изучите условия</h3><p>Проверьте ставку, срок и стоимость займа на сайте кредитора.</p></div>
-        <div class="step"><div class="num">3</div><h3>Оформите заявку</h3><p>Если условия подходят, подайте заявку онлайн.</p></div>
-      </div>
-    </section>
-
-    <section class="block reveal" id="faq">
-      <h2>Как выбрать займ онлайн</h2>
-      <p class="lead">Короткие ответы на частые вопросы.</p>
-      <details>
-        <summary>Что такое микрозайм?</summary>
-        <p>Это краткосрочный заём на небольшую сумму, который выдаёт микрофинансовая организация. Условия, ставку и срок определяет кредитор.</p>
-      </details>
-      <details>
-        <summary>На что смотреть при выборе?</summary>
-        <p>Смотрите на полную стоимость займа (ПСК) и размер переплаты, срок и порядок возврата, штрафы за просрочку, возможность досрочного погашения и наличие организации в реестре Банка России.</p>
-      </details>
-      <details>
-        <summary>Гарантирует ли сайт одобрение?</summary>
-        <p>Нет. Сайт лишь собирает предложения. Решение по заявке принимает кредитор.</p>
-      </details>
-      <details>
-        <summary>Что проверить перед подписанием договора?</summary>
-        <p>Прочитайте договор целиком: сумму к возврату, график платежей, дополнительные услуги и условия продления.</p>
-      </details>
-    </section>
   </div>
+</section>
+
+<section class="info-section" id="how">
+  <div class="container">
+
+    <h2 class="section-title">Как это работает</h2>
+
+    <div class="steps">
+
+      <div class="step">
+        <div class="step-number">1</div>
+        <h3>Выберите предложение</h3>
+        <p>Сравните доступные суммы и найдите подходящий вариант.</p>
+      </div>
+
+      <div class="step">
+        <div class="step-number">2</div>
+        <h3>Изучите условия</h3>
+        <p>Проверьте ставку, ПСК и срок возврата на сайте кредитора.</p>
+      </div>
+
+      <div class="step">
+        <div class="step-number">3</div>
+        <h3>Подайте заявку</h3>
+        <p>Если условия вам подходят, заполните заявку кредитора.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="faq" id="faq">
+  <div class="container">
+
+    <h2 class="section-title">Частые вопросы</h2>
+
+    <details>
+      <summary>Что такое микрозайм?</summary>
+      <p>Это денежный заём, предоставляемый микрофинансовой организацией на условиях договора.</p>
+    </details>
+
+    <details>
+      <summary>Как выбрать подходящий займ?</summary>
+      <p>Сравните полную стоимость займа, сумму к возврату, срок, график платежей и последствия просрочки.</p>
+    </details>
+
+    <details>
+      <summary>Гарантирует ли сайт одобрение?</summary>
+      <p>Нет. Сайт предоставляет каталог предложений. Решение принимает кредитор.</p>
+    </details>
+
+    <details>
+      <summary>Можно ли погасить займ досрочно?</summary>
+      <p>Порядок досрочного погашения определяется законодательством и условиями договора.</p>
+    </details>
+
+  </div>
+</section>
+
 </main>
 
 <footer>
   <div class="container">
+    <strong>Финансовый выбор</strong><br>
     Информация носит справочный характер и не является публичной офертой.<br>
-    Условия займов определяет кредитор. Внимательно читайте договор перед оформлением.<br>
-    <b>Реклама.</b> Сайт может получать вознаграждение за переходы по ссылкам.<br>
-    © Финансовый выбор
+    Сайт не является кредитором и не гарантирует одобрение заявок.<br>
+    Условия займов определяет кредитор. Внимательно читайте договор.<br>
+    <strong>Реклама.</strong> Сайт может получать вознаграждение
+    за переходы по партнёрским ссылкам.<br>
+    © <span id="year"></span> Финансовый выбор
   </div>
 </footer>
 
+<!-- ИНФОРМАЦИОННОЕ ОКНО -->
+
+<div class="modal" id="modal">
+  <div class="modal-content">
+    <h3 id="modalTitle">Информация</h3>
+    <p>
+      Перед оформлением проверьте полную стоимость займа,
+      срок возврата, сумму платежей и условия договора
+      непосредственно на сайте кредитора.
+    </p>
+    <button class="modal-close" id="modalClose">
+      Понятно
+    </button>
+  </div>
+</div>
+
 <script>
-(function () {
-  var box = document.getElementById('cards');
-  var cards = Array.prototype.slice.call(box.querySelectorAll('.card'));
-  var input = document.getElementById('search');
-  var sortEl = document.getElementById('sort');
-  var chips = document.querySelectorAll('#chips .chip');
-  var empty = document.getElementById('empty');
-  var count = document.getElementById('count');
-  var filter = 'all';
+(function() {
+
+  const cards = [...document.querySelectorAll('.card')];
+
+  const searchInput = document.getElementById('searchInput');
+  const searchPanel = document.getElementById('searchPanel');
+  const sortSelect = document.getElementById('sortSelect');
+  const count = document.getElementById('count');
+  const empty = document.getElementById('empty');
+  const filters = [...document.querySelectorAll('.filter')];
+
+  let activeFilter = 'all';
 
   function plural(n) {
-    var m10 = n % 10, m100 = n % 100;
-    if (m10 === 1 && m100 !== 11) return 'предложение';
-    if (m10 >= 2 && m10 <= 4 && (m100 < 12 || m100 > 14)) return 'предложения';
+    const a = n % 10;
+    const b = n % 100;
+
+    if (a === 1 && b !== 11) return 'предложение';
+
+    if (a >= 2 && a <= 4 && (b < 12 || b > 14)) {
+      return 'предложения';
+    }
+
     return 'предложений';
   }
 
-  function apply() {
-    var q = input.value.toLowerCase().trim();
-    var mode = sortEl.value;
-    var list = cards.slice();
-    list.sort(function (a, b) {
-      var A = +a.dataset.amount, B = +b.dataset.amount;
-      if (mode === 'desc') return B - A || a.dataset.i - b.dataset.i;
-      if (mode === 'asc') return A - B || a.dataset.i - b.dataset.i;
-      return a.dataset.i - b.dataset.i;
+  function render() {
+
+    const query = searchInput.value
+      .trim()
+      .toLocaleLowerCase('ru');
+
+    const mode = sortSelect.value;
+
+    const sorted = [...cards].sort((a,b) => {
+
+      const A = Number(a.dataset.amount);
+      const B = Number(b.dataset.amount);
+
+      if (mode === 'desc') {
+        return B - A;
+      }
+
+      if (mode === 'asc') {
+        return A - B;
+      }
+
+      return Number(a.dataset.order) -
+        Number(b.dataset.order);
     });
-    var shown = 0;
-    list.forEach(function (c) {
-      var amount = +c.dataset.amount;
-      var okText = c.textContent.toLowerCase().indexOf(q) !== -1;
-      var okF = filter === 'all' || (filter === 'low' && amount <= 50000) || (filter === 'high' && amount > 50000);
-      var hit = okText && okF;
-      c.style.display = hit ? '' : 'none';
-      if (hit) shown++;
-      box.appendChild(c);
+
+    let visible = 0;
+
+    sorted.forEach(card => {
+
+      const amount = Number(card.dataset.amount);
+
+      const name = card.dataset.name
+        .toLocaleLowerCase('ru');
+
+      const matchesSearch = name.includes(query);
+
+      let matchesFilter = true;
+
+      if (activeFilter === 'online') {
+        matchesFilter = card.dataset.type === 'online';
+      }
+
+      if (activeFilter === 'low') {
+        matchesFilter = amount <= 50000;
+      }
+
+      if (activeFilter === 'high') {
+        matchesFilter = amount > 50000;
+      }
+
+      const show = matchesSearch && matchesFilter;
+
+      card.hidden = !show;
+
+      if (show) visible++;
+
+      document.getElementById('cards').appendChild(card);
     });
-    empty.style.display = shown ? 'none' : 'block';
-    count.textContent = shown + ' ' + plural(shown);
+
+    count.textContent = visible + ' ' + plural(visible);
+
+    empty.style.display = visible ? 'none' : 'block';
   }
 
-  input.addEventListener('input', apply);
-  sortEl.addEventListener('change', apply);
-  chips.forEach(function (ch) {
-    ch.addEventListener('click', function () {
-      chips.forEach(function (x) { x.classList.remove('on'); });
-      ch.classList.add('on');
-      filter = ch.dataset.f;
-      apply();
-    });
-  });
-  apply();
+  // Фильтры
 
-  var items = document.querySelectorAll('.reveal');
-  if ('IntersectionObserver' in window) {
-    var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (e) {
-        if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+  filters.forEach(button => {
+
+    button.addEventListener('click', () => {
+
+      activeFilter = button.dataset.filter;
+
+      filters.forEach(item => {
+        item.classList.toggle(
+          'active',
+          item === button
+        );
       });
-    }, { threshold: 0.08 });
-    items.forEach(function (el, i) {
-      el.style.transitionDelay = (el.classList.contains('card') ? (i % 3) * 70 : 0) + 'ms';
-      io.observe(el);
+
+      render();
     });
-  } else {
-    items.forEach(function (el) { el.classList.add('in'); });
-  }
+
+  });
+
+  // Поиск
+
+  document.getElementById('searchButton')
+    .addEventListener('click', () => {
+
+      searchPanel.classList.toggle('open');
+
+      if (searchPanel.classList.contains('open')) {
+        searchInput.focus();
+      }
+
+    });
+
+  searchInput.addEventListener('input', render);
+
+  // Сортировка
+
+  sortSelect.addEventListener('change', render);
+
+  // Кнопка фильтра в шапке
+
+  document.getElementById('filterButton')
+    .addEventListener('click', () => {
+
+      document.getElementById('filterSection')
+        .scrollIntoView({behavior:'smooth'});
+
+    });
+
+  document.getElementById('quickFilter')
+    .addEventListener('click', () => {
+
+      activeFilter = 'all';
+
+      filters.forEach(button => {
+        button.classList.toggle(
+          'active',
+          button.dataset.filter === 'all'
+        );
+      });
+
+      render();
+
+    });
+
+  // Меню
+
+  document.getElementById('menuButton')
+    .addEventListener('click', () => {
+
+      document.getElementById('headerMenu')
+        .classList.toggle('open');
+
+    });
+
+  document.querySelectorAll('.header-menu a')
+    .forEach(link => {
+
+      link.addEventListener('click', () => {
+        document.getElementById('headerMenu')
+          .classList.remove('open');
+      });
+
+    });
+
+  // Развернуть описание
+
+  document.getElementById('expandButton')
+    .addEventListener('click', function() {
+
+      const more = document.getElementById('heroMore');
+
+      more.classList.toggle('open');
+
+      this.textContent = more.classList.contains('open')
+        ? 'Свернуть ⌃'
+        : 'Развернуть ⌄';
+
+    });
+
+  // Информационные окна
+
+  const modal = document.getElementById('modal');
+
+  document.querySelectorAll('.info-btn')
+    .forEach(button => {
+
+      button.addEventListener('click', () => {
+
+        document.getElementById('modalTitle')
+          .textContent = button.dataset.info;
+
+        modal.classList.add('open');
+
+      });
+
+    });
+
+  document.getElementById('modalClose')
+    .addEventListener('click', () => {
+      modal.classList.remove('open');
+    });
+
+  modal.addEventListener('click', event => {
+
+    if (event.target === modal) {
+      modal.classList.remove('open');
+    }
+
+  });
+
+  // Год
+
+  document.getElementById('year').textContent =
+    new Date().getFullYear();
+
+  render();
+
 })();
 </script>
 
